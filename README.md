@@ -38,8 +38,8 @@ target_link_libraries(your_target PRIVATE MathGroup::MathGroup)
 ```cmake
 include(FetchContent)
 FetchContent_Declare(MathGroup
-  GIT_REPOSITORY <your_repo_url>
-  GIT_TAG        <tag_or_commit>
+  GIT_REPOSITORY https://github.com/AbstractClassroom-CPP/MathGroup
+  GIT_TAG        v0.2.0
 )
 FetchContent_MakeAvailable(MathGroup)
 
