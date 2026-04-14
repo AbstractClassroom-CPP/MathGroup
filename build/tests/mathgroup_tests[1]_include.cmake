@@ -1,0 +1,5 @@
+if(EXISTS "/Volumes/DockDrive/teaching/MathGroup/build/tests/mathgroup_tests[1]_tests.cmake")
+  include("/Volumes/DockDrive/teaching/MathGroup/build/tests/mathgroup_tests[1]_tests.cmake")
+else()
+  add_test(mathgroup_tests_NOT_BUILT mathgroup_tests_NOT_BUILT)
+endif()

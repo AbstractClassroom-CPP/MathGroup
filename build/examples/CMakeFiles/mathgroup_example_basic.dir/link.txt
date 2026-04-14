@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/mathgroup_example_basic.dir/basic.cpp.o -o mathgroup_example_basic  ../libMathGroup.a

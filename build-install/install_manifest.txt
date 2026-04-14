@@ -1,0 +1,6 @@
+/Volumes/DockDrive/teaching/MathGroup/install/lib/libMathGroup.a
+/Volumes/DockDrive/teaching/MathGroup/install/include/mathgroup/group.hpp
+/Volumes/DockDrive/teaching/MathGroup/install/lib/cmake/MathGroup/MathGroupTargets.cmake
+/Volumes/DockDrive/teaching/MathGroup/install/lib/cmake/MathGroup/MathGroupTargets-noconfig.cmake
+/Volumes/DockDrive/teaching/MathGroup/install/lib/cmake/MathGroup/MathGroupConfig.cmake
+/Volumes/DockDrive/teaching/MathGroup/install/lib/cmake/MathGroup/MathGroupConfigVersion.cmake

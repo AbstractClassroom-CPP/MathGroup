@@ -1,0 +1,2 @@
+/usr/bin/ar qc libMathGroup.a CMakeFiles/MathGroup.dir/src/group.cpp.o
+/usr/bin/ranlib libMathGroup.a

@@ -1,0 +1,59 @@
+{
+  "tests": 7,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "Group",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "OrderOperationIdentityInverseWork",
+          "file": "\/Volumes\/DockDrive\/teaching\/MathGroup\/tests\/group_test.cpp",
+          "line": 28
+        },
+        {
+          "name": "MissingIdentityThrowsOnBuild",
+          "file": "\/Volumes\/DockDrive\/teaching\/MathGroup\/tests\/group_test.cpp",
+          "line": 36
+        },
+        {
+          "name": "MissingOperationTableThrowsOnBuild",
+          "file": "\/Volumes\/DockDrive\/teaching\/MathGroup\/tests\/group_test.cpp",
+          "line": 48
+        }
+      ]
+    },
+    {
+      "name": "DirectSum",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "Z2PlusZ3ProducesComponentwiseGroup",
+          "file": "\/Volumes\/DockDrive\/teaching\/MathGroup\/tests\/group_test.cpp",
+          "line": 75
+        },
+        {
+          "name": "DirectSumPlusRegularGroup",
+          "file": "\/Volumes\/DockDrive\/teaching\/MathGroup\/tests\/group_test.cpp",
+          "line": 99
+        },
+        {
+          "name": "DirectSumOfDirectSums",
+          "file": "\/Volumes\/DockDrive\/teaching\/MathGroup\/tests\/group_test.cpp",
+          "line": 121
+        }
+      ]
+    },
+    {
+      "name": "Isomorphism",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "ElementOrderAndIsomorphism",
+          "file": "\/Volumes\/DockDrive\/teaching\/MathGroup\/tests\/group_test.cpp",
+          "line": 181
+        }
+      ]
+    }
+  ]
+}

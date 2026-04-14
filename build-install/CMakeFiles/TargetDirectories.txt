@@ -1,0 +1,7 @@
+/Volumes/DockDrive/teaching/MathGroup/build-install/CMakeFiles/MathGroup.dir
+/Volumes/DockDrive/teaching/MathGroup/build-install/CMakeFiles/edit_cache.dir
+/Volumes/DockDrive/teaching/MathGroup/build-install/CMakeFiles/rebuild_cache.dir
+/Volumes/DockDrive/teaching/MathGroup/build-install/CMakeFiles/list_install_components.dir
+/Volumes/DockDrive/teaching/MathGroup/build-install/CMakeFiles/install.dir
+/Volumes/DockDrive/teaching/MathGroup/build-install/CMakeFiles/install/local.dir
+/Volumes/DockDrive/teaching/MathGroup/build-install/CMakeFiles/install/strip.dir
