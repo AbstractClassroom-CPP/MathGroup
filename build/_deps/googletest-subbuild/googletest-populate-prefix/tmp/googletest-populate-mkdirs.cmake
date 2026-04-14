@@ -6,22 +6,22 @@ cmake_minimum_required(VERSION ${CMAKE_VERSION}) # this file comes with cmake
 # If CMAKE_DISABLE_SOURCE_CHANGES is set to true and the source directory is an
 # existing directory in our source tree, calling file(MAKE_DIRECTORY) on it
 # would cause a fatal error, even though it would be a no-op.
-if(NOT EXISTS "/Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-src")
-  file(MAKE_DIRECTORY "/Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-src")
+if(NOT EXISTS "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-src")
+  file(MAKE_DIRECTORY "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-src")
 endif()
 file(MAKE_DIRECTORY
-  "/Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-build"
-  "/Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-subbuild/googletest-populate-prefix"
-  "/Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-subbuild/googletest-populate-prefix/tmp"
-  "/Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp"
-  "/Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-subbuild/googletest-populate-prefix/src"
-  "/Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp"
+  "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-build"
+  "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-subbuild/googletest-populate-prefix"
+  "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-subbuild/googletest-populate-prefix/tmp"
+  "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp"
+  "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-subbuild/googletest-populate-prefix/src"
+  "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp"
 )
 
 set(configSubDirs )
 foreach(subDir IN LISTS configSubDirs)
-    file(MAKE_DIRECTORY "/Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/${subDir}")
+    file(MAKE_DIRECTORY "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/${subDir}")
 endforeach()
 if(cfgdir)
-  file(MAKE_DIRECTORY "/Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp${cfgdir}") # cfgdir has leading slash
+  file(MAKE_DIRECTORY "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp${cfgdir}") # cfgdir has leading slash
 endif()

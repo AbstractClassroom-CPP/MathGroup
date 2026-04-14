@@ -1,13 +1,13 @@
-Start testing: Apr 13 21:32 EDT
+Start testing: Apr 14 09:45 EDT
 ----------------------------------------------------------
 1/7 Testing: Group.OrderOperationIdentityInverseWork
 1/7 Test: Group.OrderOperationIdentityInverseWork
-Command: "/Volumes/DockDrive/teaching/MathGroup/build/tests/mathgroup_tests" "--gtest_filter=Group.OrderOperationIdentityInverseWork" "--gtest_also_run_disabled_tests"
-Directory: /Volumes/DockDrive/teaching/MathGroup/build/tests
-"Group.OrderOperationIdentityInverseWork" start time: Apr 13 21:32 EDT
+Command: "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests/mathgroup_tests" "--gtest_filter=Group.OrderOperationIdentityInverseWork" "--gtest_also_run_disabled_tests"
+Directory: /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests
+"Group.OrderOperationIdentityInverseWork" start time: Apr 14 09:45 EDT
 Output:
 ----------------------------------------------------------
-Running main() from /Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Running main() from /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-src/googletest/src/gtest_main.cc
 Note: Google Test filter = Group.OrderOperationIdentityInverseWork
 [==========] Running 1 test from 1 test suite.
 [----------] Global test environment set-up.
@@ -20,21 +20,21 @@ Note: Google Test filter = Group.OrderOperationIdentityInverseWork
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"Group.OrderOperationIdentityInverseWork" end time: Apr 13 21:32 EDT
+"Group.OrderOperationIdentityInverseWork" end time: Apr 14 09:45 EDT
 "Group.OrderOperationIdentityInverseWork" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 2/7 Testing: Group.MissingIdentityThrowsOnBuild
 2/7 Test: Group.MissingIdentityThrowsOnBuild
-Command: "/Volumes/DockDrive/teaching/MathGroup/build/tests/mathgroup_tests" "--gtest_filter=Group.MissingIdentityThrowsOnBuild" "--gtest_also_run_disabled_tests"
-Directory: /Volumes/DockDrive/teaching/MathGroup/build/tests
-"Group.MissingIdentityThrowsOnBuild" start time: Apr 13 21:32 EDT
+Command: "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests/mathgroup_tests" "--gtest_filter=Group.MissingIdentityThrowsOnBuild" "--gtest_also_run_disabled_tests"
+Directory: /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests
+"Group.MissingIdentityThrowsOnBuild" start time: Apr 14 09:45 EDT
 Output:
 ----------------------------------------------------------
-Running main() from /Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Running main() from /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-src/googletest/src/gtest_main.cc
 Note: Google Test filter = Group.MissingIdentityThrowsOnBuild
 [==========] Running 1 test from 1 test suite.
 [----------] Global test environment set-up.
@@ -50,18 +50,18 @@ Note: Google Test filter = Group.MissingIdentityThrowsOnBuild
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"Group.MissingIdentityThrowsOnBuild" end time: Apr 13 21:32 EDT
+"Group.MissingIdentityThrowsOnBuild" end time: Apr 14 09:45 EDT
 "Group.MissingIdentityThrowsOnBuild" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 3/7 Testing: Group.MissingOperationTableThrowsOnBuild
 3/7 Test: Group.MissingOperationTableThrowsOnBuild
-Command: "/Volumes/DockDrive/teaching/MathGroup/build/tests/mathgroup_tests" "--gtest_filter=Group.MissingOperationTableThrowsOnBuild" "--gtest_also_run_disabled_tests"
-Directory: /Volumes/DockDrive/teaching/MathGroup/build/tests
-"Group.MissingOperationTableThrowsOnBuild" start time: Apr 13 21:32 EDT
+Command: "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests/mathgroup_tests" "--gtest_filter=Group.MissingOperationTableThrowsOnBuild" "--gtest_also_run_disabled_tests"
+Directory: /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests
+"Group.MissingOperationTableThrowsOnBuild" start time: Apr 14 09:45 EDT
 Output:
 ----------------------------------------------------------
-Running main() from /Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Running main() from /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-src/googletest/src/gtest_main.cc
 Note: Google Test filter = Group.MissingOperationTableThrowsOnBuild
 [==========] Running 1 test from 1 test suite.
 [----------] Global test environment set-up.
@@ -77,18 +77,18 @@ Note: Google Test filter = Group.MissingOperationTableThrowsOnBuild
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"Group.MissingOperationTableThrowsOnBuild" end time: Apr 13 21:32 EDT
+"Group.MissingOperationTableThrowsOnBuild" end time: Apr 14 09:45 EDT
 "Group.MissingOperationTableThrowsOnBuild" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 4/7 Testing: DirectSum.Z2PlusZ3ProducesComponentwiseGroup
 4/7 Test: DirectSum.Z2PlusZ3ProducesComponentwiseGroup
-Command: "/Volumes/DockDrive/teaching/MathGroup/build/tests/mathgroup_tests" "--gtest_filter=DirectSum.Z2PlusZ3ProducesComponentwiseGroup" "--gtest_also_run_disabled_tests"
-Directory: /Volumes/DockDrive/teaching/MathGroup/build/tests
-"DirectSum.Z2PlusZ3ProducesComponentwiseGroup" start time: Apr 13 21:32 EDT
+Command: "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests/mathgroup_tests" "--gtest_filter=DirectSum.Z2PlusZ3ProducesComponentwiseGroup" "--gtest_also_run_disabled_tests"
+Directory: /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests
+"DirectSum.Z2PlusZ3ProducesComponentwiseGroup" start time: Apr 14 09:45 EDT
 Output:
 ----------------------------------------------------------
-Running main() from /Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Running main() from /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-src/googletest/src/gtest_main.cc
 Note: Google Test filter = DirectSum.Z2PlusZ3ProducesComponentwiseGroup
 [==========] Running 1 test from 1 test suite.
 [----------] Global test environment set-up.
@@ -104,18 +104,18 @@ Note: Google Test filter = DirectSum.Z2PlusZ3ProducesComponentwiseGroup
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"DirectSum.Z2PlusZ3ProducesComponentwiseGroup" end time: Apr 13 21:32 EDT
+"DirectSum.Z2PlusZ3ProducesComponentwiseGroup" end time: Apr 14 09:45 EDT
 "DirectSum.Z2PlusZ3ProducesComponentwiseGroup" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 5/7 Testing: DirectSum.DirectSumPlusRegularGroup
 5/7 Test: DirectSum.DirectSumPlusRegularGroup
-Command: "/Volumes/DockDrive/teaching/MathGroup/build/tests/mathgroup_tests" "--gtest_filter=DirectSum.DirectSumPlusRegularGroup" "--gtest_also_run_disabled_tests"
-Directory: /Volumes/DockDrive/teaching/MathGroup/build/tests
-"DirectSum.DirectSumPlusRegularGroup" start time: Apr 13 21:32 EDT
+Command: "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests/mathgroup_tests" "--gtest_filter=DirectSum.DirectSumPlusRegularGroup" "--gtest_also_run_disabled_tests"
+Directory: /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests
+"DirectSum.DirectSumPlusRegularGroup" start time: Apr 14 09:45 EDT
 Output:
 ----------------------------------------------------------
-Running main() from /Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Running main() from /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-src/googletest/src/gtest_main.cc
 Note: Google Test filter = DirectSum.DirectSumPlusRegularGroup
 [==========] Running 1 test from 1 test suite.
 [----------] Global test environment set-up.
@@ -131,18 +131,18 @@ Note: Google Test filter = DirectSum.DirectSumPlusRegularGroup
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"DirectSum.DirectSumPlusRegularGroup" end time: Apr 13 21:32 EDT
+"DirectSum.DirectSumPlusRegularGroup" end time: Apr 14 09:45 EDT
 "DirectSum.DirectSumPlusRegularGroup" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 6/7 Testing: DirectSum.DirectSumOfDirectSums
 6/7 Test: DirectSum.DirectSumOfDirectSums
-Command: "/Volumes/DockDrive/teaching/MathGroup/build/tests/mathgroup_tests" "--gtest_filter=DirectSum.DirectSumOfDirectSums" "--gtest_also_run_disabled_tests"
-Directory: /Volumes/DockDrive/teaching/MathGroup/build/tests
-"DirectSum.DirectSumOfDirectSums" start time: Apr 13 21:32 EDT
+Command: "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests/mathgroup_tests" "--gtest_filter=DirectSum.DirectSumOfDirectSums" "--gtest_also_run_disabled_tests"
+Directory: /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests
+"DirectSum.DirectSumOfDirectSums" start time: Apr 14 09:45 EDT
 Output:
 ----------------------------------------------------------
-Running main() from /Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Running main() from /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-src/googletest/src/gtest_main.cc
 Note: Google Test filter = DirectSum.DirectSumOfDirectSums
 [==========] Running 1 test from 1 test suite.
 [----------] Global test environment set-up.
@@ -158,18 +158,18 @@ Note: Google Test filter = DirectSum.DirectSumOfDirectSums
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"DirectSum.DirectSumOfDirectSums" end time: Apr 13 21:32 EDT
+"DirectSum.DirectSumOfDirectSums" end time: Apr 14 09:45 EDT
 "DirectSum.DirectSumOfDirectSums" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 7/7 Testing: Isomorphism.ElementOrderAndIsomorphism
 7/7 Test: Isomorphism.ElementOrderAndIsomorphism
-Command: "/Volumes/DockDrive/teaching/MathGroup/build/tests/mathgroup_tests" "--gtest_filter=Isomorphism.ElementOrderAndIsomorphism" "--gtest_also_run_disabled_tests"
-Directory: /Volumes/DockDrive/teaching/MathGroup/build/tests
-"Isomorphism.ElementOrderAndIsomorphism" start time: Apr 13 21:32 EDT
+Command: "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests/mathgroup_tests" "--gtest_filter=Isomorphism.ElementOrderAndIsomorphism" "--gtest_also_run_disabled_tests"
+Directory: /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests
+"Isomorphism.ElementOrderAndIsomorphism" start time: Apr 14 09:45 EDT
 Output:
 ----------------------------------------------------------
-Running main() from /Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Running main() from /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-src/googletest/src/gtest_main.cc
 Note: Google Test filter = Isomorphism.ElementOrderAndIsomorphism
 [==========] Running 1 test from 1 test suite.
 [----------] Global test environment set-up.
@@ -185,8 +185,8 @@ Note: Google Test filter = Isomorphism.ElementOrderAndIsomorphism
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"Isomorphism.ElementOrderAndIsomorphism" end time: Apr 13 21:32 EDT
+"Isomorphism.ElementOrderAndIsomorphism" end time: Apr 14 09:45 EDT
 "Isomorphism.ElementOrderAndIsomorphism" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Apr 13 21:32 EDT
+End testing: Apr 14 09:45 EDT

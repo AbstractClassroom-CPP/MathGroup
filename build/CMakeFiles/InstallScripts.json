@@ -1,12 +1,12 @@
 {
 	"InstallScripts" : 
 	[
-		"/Volumes/DockDrive/teaching/MathGroup/build/cmake_install.cmake",
-		"/Volumes/DockDrive/teaching/MathGroup/build/examples/cmake_install.cmake",
-		"/Volumes/DockDrive/teaching/MathGroup/build/tests/cmake_install.cmake",
-		"/Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-build/cmake_install.cmake",
-		"/Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-build/googlemock/cmake_install.cmake",
-		"/Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-build/googletest/cmake_install.cmake"
+		"/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/cmake_install.cmake",
+		"/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/examples/cmake_install.cmake",
+		"/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests/cmake_install.cmake",
+		"/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-build/cmake_install.cmake",
+		"/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-build/googletest/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

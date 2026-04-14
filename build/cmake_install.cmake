@@ -1,4 +1,4 @@
-# Install script for directory: /Volumes/DockDrive/teaching/MathGroup
+# Install script for directory: /Volumes/DockDrive/github/teaching/cse-310/MathGroup
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -38,7 +38,7 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "/Volumes/DockDrive/teaching/MathGroup/build/libMathGroup.a")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/libMathGroup.a")
   if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/libMathGroup.a" AND
      NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/libMathGroup.a")
     execute_process(COMMAND "/usr/bin/ranlib" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/libMathGroup.a")
@@ -46,14 +46,14 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE DIRECTORY FILES "/Volumes/DockDrive/teaching/MathGroup/include/")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE DIRECTORY FILES "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/include/")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/cmake/MathGroup/MathGroupTargets.cmake")
     file(DIFFERENT _cmake_export_file_changed FILES
          "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/cmake/MathGroup/MathGroupTargets.cmake"
-         "/Volumes/DockDrive/teaching/MathGroup/build/CMakeFiles/Export/b4439fdc086ac1abb7064489cb5e0e4a/MathGroupTargets.cmake")
+         "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/CMakeFiles/Export/b4439fdc086ac1abb7064489cb5e0e4a/MathGroupTargets.cmake")
     if(_cmake_export_file_changed)
       file(GLOB _cmake_old_config_files "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/cmake/MathGroup/MathGroupTargets-*.cmake")
       if(_cmake_old_config_files)
@@ -66,33 +66,33 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
     endif()
     unset(_cmake_export_file_changed)
   endif()
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/MathGroup" TYPE FILE FILES "/Volumes/DockDrive/teaching/MathGroup/build/CMakeFiles/Export/b4439fdc086ac1abb7064489cb5e0e4a/MathGroupTargets.cmake")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/MathGroup" TYPE FILE FILES "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/CMakeFiles/Export/b4439fdc086ac1abb7064489cb5e0e4a/MathGroupTargets.cmake")
   if(CMAKE_INSTALL_CONFIG_NAME MATCHES "^()$")
-    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/MathGroup" TYPE FILE FILES "/Volumes/DockDrive/teaching/MathGroup/build/CMakeFiles/Export/b4439fdc086ac1abb7064489cb5e0e4a/MathGroupTargets-noconfig.cmake")
+    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/MathGroup" TYPE FILE FILES "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/CMakeFiles/Export/b4439fdc086ac1abb7064489cb5e0e4a/MathGroupTargets-noconfig.cmake")
   endif()
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/MathGroup" TYPE FILE FILES
-    "/Volumes/DockDrive/teaching/MathGroup/build/MathGroupConfig.cmake"
-    "/Volumes/DockDrive/teaching/MathGroup/build/MathGroupConfigVersion.cmake"
+    "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/MathGroupConfig.cmake"
+    "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/MathGroupConfigVersion.cmake"
     )
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/Volumes/DockDrive/teaching/MathGroup/build/examples/cmake_install.cmake")
+  include("/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/examples/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/Volumes/DockDrive/teaching/MathGroup/build/tests/cmake_install.cmake")
+  include("/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/tests/cmake_install.cmake")
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/Volumes/DockDrive/teaching/MathGroup/build/install_local_manifest.txt"
+  file(WRITE "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
 if(CMAKE_INSTALL_COMPONENT)
@@ -108,6 +108,6 @@ else()
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/Volumes/DockDrive/teaching/MathGroup/build/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

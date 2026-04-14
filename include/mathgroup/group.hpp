@@ -10,6 +10,7 @@
 #include <type_traits>
 #include <utility>
 #include <vector>
+#include <ostream>
 
 namespace mathgroup {
 
@@ -22,6 +23,11 @@ concept GroupElement = requires(const E& e) {
     { e == e } -> std::convertible_to<bool>;
     { e != e } -> std::convertible_to<bool>;
 };
+
+template <GroupElement E>
+inline std::ostream& operator<<(std::ostream& os, const E& e) {
+    return os << e.value();
+}
 
 template <GroupElement E>
 class group {
@@ -408,14 +414,4 @@ template <GroupElement A, GroupElement B>
 }
 
 } // namespace mathgroup
-
-
-
-
-
-
-
-
-
-
 

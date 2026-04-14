@@ -4,14 +4,14 @@
 
 
 # Configuration directories and files
-SourceDirectory: /Volumes/DockDrive/teaching/MathGroup
-BuildDirectory: /Volumes/DockDrive/teaching/MathGroup/build
+SourceDirectory: /Volumes/DockDrive/github/teaching/cse-310/MathGroup
+BuildDirectory: /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build
 
 # Where to place the cost data store
 CostDataFile: 
 
 # Site is something like machine.domain, i.e. pragmatic.crd
-Site: Mac.attlocal.net
+Site: Nathans-Mac-mini.local
 
 # Build name is osname-revision-compiler, i.e. Linux-2.4.2-2smp-c++
 BuildName: Darwin-c++
@@ -27,7 +27,7 @@ SubmitInactivityTimeout:
 NightlyStartTime: 00:00:00 EDT
 
 # Commands for the build/test/submit cycle
-ConfigureCommand: "/opt/homebrew/bin/cmake" "/Volumes/DockDrive/teaching/MathGroup"
+ConfigureCommand: "/opt/homebrew/bin/cmake" "/Volumes/DockDrive/github/teaching/cse-310/MathGroup"
 MakeCommand: /opt/homebrew/bin/cmake --build . --config "${CTEST_CONFIGURATION_TYPE}"
 DefaultCTestConfigurationType: Release
 
@@ -64,7 +64,7 @@ UpdateType: git
 
 # Compiler info
 Compiler: /usr/bin/c++
-CompilerVersion: 17.0.0.17000604
+CompilerVersion: 17.0.0.17000013
 
 # Dynamic analysis (MemCheck)
 PurifyCommand: 

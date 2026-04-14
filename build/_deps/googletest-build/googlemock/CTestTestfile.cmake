@@ -1,6 +1,6 @@
 # CMake generated Testfile for 
-# Source directory: /Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-src/googlemock
-# Build directory: /Volumes/DockDrive/teaching/MathGroup/build/_deps/googletest-build/googlemock
+# Source directory: /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-src/googlemock
+# Build directory: /Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/_deps/googletest-build/googlemock
 # 
 # This file includes the relevant testing commands required for 
 # testing this directory and lists subdirectories to be tested as well.

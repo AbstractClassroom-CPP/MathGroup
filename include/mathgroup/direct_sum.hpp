@@ -5,6 +5,7 @@
 #include <stdexcept>
 #include <type_traits>
 #include <utility>
+#include <ostream>
 
 #include <mathgroup/group.hpp>
 
@@ -34,6 +35,10 @@ struct direct_sum_element {
     }
 
     friend bool operator!=(const direct_sum_element& a, const direct_sum_element& b) { return !(a == b); }
+
+    friend std::ostream& operator<<(std::ostream& os, const direct_sum_element& e) {
+        return os << "(" << e.left << ", " << e.right << ")";
+    }
 };
 
 // A DirectSum is itself a group with elements being all ordered pairs from G x H.

@@ -1,11 +1,8 @@
-Group.ZAddOperationWorks 1 0.00661621
-Group.MissingIdentityThrows 1 0.00602488
-Group.MissingInverseThrows 1 0.00475146
-Group.OrderOperationIdentityInverseWork 10 0.0012675
-Group.MissingIdentityThrowsOnBuild 9 0.000451505
-Group.MissingOperationTableThrowsOnBuild 10 0.000322971
-DirectSum.Z2PlusZ3ProducesComponentwiseGroup 5 0.000743567
-DirectSum.DirectSumPlusRegularGroup 4 0.000778052
-DirectSum.DirectSumOfDirectSums 4 0.00100077
-Isomorphism.ElementOrderAndIsomorphism 3 0.000941611
+Group.OrderOperationIdentityInverseWork 1 0.00406075
+Group.MissingIdentityThrowsOnBuild 1 0.00385725
+Group.MissingOperationTableThrowsOnBuild 1 0.00358967
+DirectSum.Z2PlusZ3ProducesComponentwiseGroup 1 0.00323608
+DirectSum.DirectSumPlusRegularGroup 1 0.00358963
+DirectSum.DirectSumOfDirectSums 1 0.004322
+Isomorphism.ElementOrderAndIsomorphism 1 0.00324883
 ---

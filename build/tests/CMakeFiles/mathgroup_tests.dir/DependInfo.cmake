@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Volumes/DockDrive/teaching/MathGroup/tests/group_test.cpp" "tests/CMakeFiles/mathgroup_tests.dir/group_test.cpp.o" "gcc" "tests/CMakeFiles/mathgroup_tests.dir/group_test.cpp.o.d"
+  "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/tests/group_test.cpp" "tests/CMakeFiles/mathgroup_tests.dir/group_test.cpp.o" "gcc" "tests/CMakeFiles/mathgroup_tests.dir/group_test.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

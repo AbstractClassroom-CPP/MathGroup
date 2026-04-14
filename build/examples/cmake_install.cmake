@@ -1,4 +1,4 @@
-# Install script for directory: /Volumes/DockDrive/teaching/MathGroup/examples
+# Install script for directory: /Volumes/DockDrive/github/teaching/cse-310/MathGroup/examples
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -40,6 +40,6 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/Volumes/DockDrive/teaching/MathGroup/build/examples/install_local_manifest.txt"
+  file(WRITE "/Volumes/DockDrive/github/teaching/cse-310/MathGroup/build/examples/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
