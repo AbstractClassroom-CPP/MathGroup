@@ -1,0 +1,67 @@
+# CMake / build output
+/build/
+/build-*/
+/cmake-build-*/
+
+# Install prefix (if you use the in-repo install/ directory for local installs)
+/install/
+
+# CMake generated files (commonly appear in the source dir if someone in-source builds)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+install_manifest.txt
+DartConfiguration.tcl
+Testing/
+_compile_commands.json
+compile_commands.json
+
+# Built binaries / libs
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# Debug / profiling
+*.dSYM/
+*.pdb
+*.idb
+*.profraw
+*.profdata
+*.gcda
+*.gcno
+*.gcov
+*.coverage
+
+# Dependency/build system caches
+_deps/
+.vscode/
+.idea/
+*.iml
+
+# macOS / general OS cruft
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary / backup files
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# Optional: clangd cache
+.cache/
+
